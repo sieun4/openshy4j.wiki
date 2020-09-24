@@ -14,14 +14,14 @@ Openshy4j API Server
 
 ## Image
 
-## Network 
+## Network 🌐
 * [Get_Network](https://github.com/sieun4/openshy4j/wiki/Get-Network-%F0%9F%8C%90)
 * [List_Networks](https://github.com/sieun4/openshy4j/wiki/List-Networks-%F0%9F%8C%90)
 * [Create_Network](https://github.com/sieun4/openshy4j/wiki/Create-Network-%F0%9F%8C%90)
 * [Update_Network](https://github.com/sieun4/openshy4j/wiki/Update-Network-%F0%9F%8C%90)
 * [Delete_Network](https://github.com/sieun4/openshy4j/wiki/Delete-Network-%F0%9F%8C%90)
 
-## Subnet
+## Subnet 🕸
 * [Get_Subnet]
 * [List_Subnets]
 * [Create_Subent](https://github.com/sieun4/openshy4j/wiki/Create-Subnet-%F0%9F%95%B8)
