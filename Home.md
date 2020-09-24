@@ -4,6 +4,8 @@ Openshy4j API Server
 
 ## Cinder
 
+* List_Volumes
+
 ## Flavor
 
 ## Image
