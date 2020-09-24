@@ -1,21 +1,24 @@
-# **URL🌐**
+# **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
 |POST| `/network/create` | 네트워크 생성|
 
 
+
 # **Parameters** 
 |KEY | TYPE | DESCRIPTION |
-|:---:|:---:|:---|
+|:---:|:---:|:---:|
 |`name`|String|네트워크 이름|
 |`networkType`|NetworkType|네트워크 타입|
 |`externalRouter`|boolean|외부 네트워크 연결 여부|
 |`shared`|boolean|네트워크 공유 여부|
 
+
 # **Header**
 ```
 Content-Type: application/json
 ```
+
 
 # **Body**
 
@@ -28,8 +31,6 @@ Content-Type: application/json
   "shared": true
 } 
 ```
-
-
 
 # **Response**
 ```
