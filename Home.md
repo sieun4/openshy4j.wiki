@@ -2,9 +2,13 @@ Openshy4j API Server
 
 ## Token && Identity
 
-## Cinder
+## Volume
 
-* [List_Volume](https://github.com/sieun4/openshy4j/wiki/list-Volumes)
+* [Get_Volume](https://github.com/sieun4/openshy4j/wiki/list-Volumes)
+* [List_Volumes]()
+* [Create_Volume]()
+* [Create_Bootable_Volume]()
+* [Delete_Volume]()
 
 ## Flavor
 
