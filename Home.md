@@ -31,3 +31,11 @@ Openshy4j API Server
 * [Update_Router](https://github.com/sieun4/openshy4j/wiki/Update-Router-%F0%9F%97%BA)
 * [attach_Subnet](https://github.com/sieun4/openshy4j/wiki/Attach-Subnet-to-Router-%F0%9F%97%BA)
 * [detach_Subnet](https://github.com/sieun4/openshy4j/wiki/Detach-Subnet-to-Router-%F0%9F%97%BA)
+
+
+## Server
+* [Get_Server]()
+* [List_Servers]()
+* [Create_Server]()
+* [Action_server]()
+* [Delete_server]()
