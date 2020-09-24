@@ -11,7 +11,7 @@
 | 변수명   | 타입   | 설명             |
 | -------- | ------ | ---------------- |
 | routerID | String | Router ID        |
-| subnetID | String | 떼어낼 Subnet ID |
+| subnetID | String | 분리할 Subnet ID |
 
 ## Header
 
