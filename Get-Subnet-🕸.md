@@ -8,7 +8,7 @@
 # **Parameters** 
 |KEY | TYPE | DESCRIPTION |
 |:---:|:---:|:---:|
-|`subnetId`|String|조회하고자 서브넷 ID|
+|`subnetId`|String|조회하고자 하는 서브넷 ID|
 
 
 # **Header**
