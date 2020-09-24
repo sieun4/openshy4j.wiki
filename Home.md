@@ -34,8 +34,8 @@ Openshy4j API Server
 
 
 ## Server
-* [Get_Server]()
-* [List_Servers]()
-* [Create_Server]()
-* [Action_server]()
-* [Delete_server]()
+* [Get_Server](https://github.com/sieun4/openshy4j/wiki/Get-Server-%F0%9F%92%BB)
+* [List_Servers](https://github.com/sieun4/openshy4j/wiki/List-Server-%F0%9F%92%BB)
+* [Create_Server](https://github.com/sieun4/openshy4j/wiki/Create-Server-%F0%9F%92%BB)
+* [Action_server](https://github.com/sieun4/openshy4j/wiki/Action-Server-%F0%9F%92%BB)
+* [Delete_server](https://github.com/sieun4/openshy4j/wiki/Delete-Server-%F0%9F%92%BB)
