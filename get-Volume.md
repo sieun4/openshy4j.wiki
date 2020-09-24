@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                            | 설명                 |
 | ------ | ------------------------------- | -------------------- |
-| GET    | localhost:8080/cinder/:volumeId | 특정 Volume 가져오기 |
+| GET    | localhost:8080/volume/:volumeId | 특정 Volume 가져오기 |
 
 ## Parameter Description
 
