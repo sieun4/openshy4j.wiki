@@ -4,6 +4,12 @@
 |GET| `/network` | 네트워크 리스트 조회|
 
 
+# **Header**
+```
+Content-Type: application/json
+```
+
+
 # **Response: Success**
 ```
 {
