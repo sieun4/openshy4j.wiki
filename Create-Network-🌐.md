@@ -31,7 +31,7 @@ Content-Type: application/json
 } 
 ```
 
-# **Response:Success**
+# **Response: Success**
 ```
 {
     "status": "ACTIVE",
