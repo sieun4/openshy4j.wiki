@@ -4,7 +4,7 @@
 
 | 메소드 | 경로              | 설명        |
 | ------ | ----------------- | ----------- |
-| Delete | /volume/:volumeId | Volume 삭제 |
+| DELETE | /volume/:volumeId | Volume 삭제 |
 
 ## Parameter Description
 
