@@ -4,11 +4,16 @@
 |:---:|:---:|:---:|
 |GET| `/network/{networkId}` |특정 네트워크 정보 조회|
 
-# **Parameters**
-|METHOD | PATH | DESCRIPTION |
-|:---:|:---:|:---:|
-|GET| `/network/{networkId}` |특정 네트워크 정보 조회|
 
+# **Parameters** 
+|KEY | TYPE | DESCRIPTION |
+|:---:|:---:|:---:|
+|`networkId`|String|네트워크 ID|
+
+
+# **Header**
+```
+Content-Type: application/json
 
 # **Response: Success**
 ```
