@@ -1,7 +1,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|GET| `/subnet/` |서브넷 전체 리스트|
+|GET| `/subnet/` |서브넷 전체 리스트 조회|
 
 
 # **Parameters** 
