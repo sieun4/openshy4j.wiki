@@ -4,7 +4,7 @@ Openshy4j API Server
 
 ## Cinder
 
-* List_Volumes
+* [List_Volume](https://github.com/sieun4/openshy4j/wiki/list-Volumes)
 
 ## Flavor
 
