@@ -8,7 +8,7 @@
 # **Parameters** 
 |KEY | TYPE | DESCRIPTION |
 |:---:|:---:|:---:|
-|`subnetId`|String|서브넷이 연결되는 네트워크 ID|
+|`subnetId`|String|삭제하고자 하는 서브넷 ID|
 
 
 
