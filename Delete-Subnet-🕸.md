@@ -24,7 +24,5 @@ Content-Type: application/json
 ``` 
 {
  Subnet: 98f878a1-06b3-4c22-943b-08cfca6f7048 has been successfully deleted.
- }
-
-
+}
 ```
