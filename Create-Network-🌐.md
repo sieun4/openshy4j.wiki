@@ -24,7 +24,6 @@ Content-Type: application/json
 
 ``` 
 {
-
   "name": "testCreateNet",
   "networkType": "vxlan",
   "externalRouter": false,
@@ -32,7 +31,7 @@ Content-Type: application/json
 } 
 ```
 
-# **Response**
+# **Response:Success**
 ```
 {
     "status": "ACTIVE",
