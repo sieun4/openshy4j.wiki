@@ -29,5 +29,5 @@ Openshy4j API Server
 * [Create_Router](https://github.com/sieun4/openshy4j/wiki/Create-Router-%F0%9F%97%BA)
 * [Delete_Router](https://github.com/sieun4/openshy4j/wiki/Delete-Router-%F0%9F%97%BA)
 * [Update_Router](https://github.com/sieun4/openshy4j/wiki/Update-Router-%F0%9F%97%BA)
-* [attach_Subnet](https://github.com/sieun4/openshy4j/wiki/-Router-%F0%9F%97%BA)
-* [detach_Subnet](https://github.com/sieun4/openshy4j/wiki/Get-Router-%F0%9F%97%BA)
+* [attach_Subnet](https://github.com/sieun4/openshy4j/wiki/Attach-Subnet-to-Router-%F0%9F%97%BA)
+* [detach_Subnet](https://github.com/sieun4/openshy4j/wiki/Detach-Subnet-to-Router-%F0%9F%97%BA)
