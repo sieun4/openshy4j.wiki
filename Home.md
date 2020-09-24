@@ -22,9 +22,9 @@ Openshy4j API Server
 * [Delete_Network](https://github.com/sieun4/openshy4j/wiki/Delete-Network-%F0%9F%8C%90)
 
 ## Subnet 🕸
-* [Get_Subnet]
-* [List_Subnets]
-* [Create_Subent](https://github.com/sieun4/openshy4j/wiki/Create-Subnet-%F0%9F%95%B8)
+* [Get_Subnet](https://github.com/sieun4/openshy4j/wiki/Get-Subnet-%F0%9F%95%B8)
+* [List_Subnets](https://github.com/sieun4/openshy4j/wiki/List-Subnets-%F0%9F%95%B8)
+* [Create_Subnet](https://github.com/sieun4/openshy4j/wiki/Create-Subnet-%F0%9F%95%B8)
 * [Update_Subnet](https://github.com/sieun4/openshy4j/wiki/Update-Subnet-%F0%9F%95%B8)
 * [Delete_Subnet](https://github.com/sieun4/openshy4j/wiki/Delete-Subnet-%F0%9F%95%B8)
 
