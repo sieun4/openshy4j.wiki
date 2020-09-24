@@ -24,3 +24,10 @@ Openshy4j API Server
 ## Subnet
 
 ## Router
+* [Get_Router]()
+* [List_Routers]()
+* [Create_Router]()
+* [Delete_Router]()
+* [Update_Router]()
+* [attach_Subnet]()
+* [detach_Subnet]()
