@@ -1,7 +1,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|GET| `/network` | 네트워크 리스트 조회|
+|GET| `/network` | 네트워크 전체 리스트 조회|
 
 
 # **Header**
