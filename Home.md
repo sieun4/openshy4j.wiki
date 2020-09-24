@@ -11,6 +11,7 @@ Openshy4j API Server
 ## Image
 
 ## Network
+* [Get_Network](https://github.com/sieun4/openshy4j/wiki/Get-Network-%F0%9F%8C%90)
 * [Create_Network](https://github.com/sieun4/openshy4j/wiki/Create-Network-%F0%9F%8C%90)
 
 ## Subnet
