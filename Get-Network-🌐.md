@@ -1,6 +1,12 @@
 
+# **URL**
+|METHOD | PATH | DESCRIPTION |
+|:---:|:---:|:---:|
+|GET| `/network/{networkId}` |네트워크 정보 조회|
 
 
+# **Response: Success**
+```
 {
     "status": "ACTIVE",
     "subnets": [],
@@ -18,3 +24,4 @@
     "availability_zones": [],
     "mtu": 1450
 }
+```
