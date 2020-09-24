@@ -12,8 +12,8 @@
 |`networkId`|String|서브넷이 연결되는 네트워크 ID|
 |`startIp`|String|서브넷 범위내 할당 가능한 가장 첫번째 IP|
 |`endIp`|String|서브넷 범위내 할당 가능한 가장 마지막 IP|
-|`gateway`|String|네트워크 공유 여부|
-|`DnsNameServer`|boolean|네트워크 공유 여부|
+|`gateway`|String|서브넷의 게이트웨이 IP|
+|`dnsNames`|String|서브넷의 DNS Server IP|
 |`cidr`|String|서브넷 IP 대역|
 
 
