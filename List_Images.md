@@ -13,11 +13,12 @@
 
 # **Header**
 ```
+Content-Type: application/json
 ```
 
 # **Response: Success**
 ```
 {
-    
+    // 화면으로 구성하였습니다.
 }
 ```
