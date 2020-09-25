@@ -12,7 +12,7 @@ Content-Type: application/json
 ***
 
 # Response
-##Success
+## SUCCESS
 ```json
 [
     {
