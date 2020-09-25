@@ -15,6 +15,8 @@ Openshy4j API Server
 ## Image 💿
 * [List_Images](https://github.com/sieun4/openshy4j/wiki/List_Images)
 * [Create_Image](https://github.com/sieun4/openshy4j/wiki/Create_Image)
+* [Update_Image](https://github.com/sieun4/openshy4j/wiki/Update_Image)
+* [Delete_Image](https://github.com/sieun4/openshy4j/wiki/Delete_Image)
 
 ## Network 🌐
 * [Get_Network](https://github.com/sieun4/openshy4j/wiki/Get-Network-%F0%9F%8C%90)
