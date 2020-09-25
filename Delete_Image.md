@@ -2,7 +2,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|post| `v2/images/deleteImageRequest` |이미지 삭제 요청|
+|post| `/v2/images/deleteImageRequest` |이미지 삭제 요청|
 
 
 # **Parameters** 
