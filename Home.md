@@ -11,6 +11,7 @@ Openshy4j API Server
 * [Delete_Volume](https://github.com/sieun4/openshy4j/wiki/Delete-Volume-%F0%9F%93%80)
 
 ## Flavor
+* [List_Flavors](https://github.com/sieun4/openshy4j/wiki/List-Flavors)
 
 ## Image 💿
 * [List_Images](https://github.com/sieun4/openshy4j/wiki/List_Images)
