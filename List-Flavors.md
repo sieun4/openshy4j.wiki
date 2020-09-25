@@ -1,11 +1,11 @@
 # URL
 |METHOD|PATH|DESCRIPTION| 
 |-------|-------|-------|
-|GET|/|Flavor 리스트 조회|
+|GET|/flavor/|Flavor 리스트 조회|
 
 
 # Header
-`Content-Type: application/json`
+```Content-Type: application/json```
 
 # Response: Success
 ```json
