@@ -1,15 +1,18 @@
-# URL
+# Request
+## URL
 |METHOD|PATH|DESCRIPTION| 
 |-------|-------|-------|
 |GET|/flavor/|Flavor 리스트 조회|
 
-
-# Header
+## Header
 ```
 Content-Type: application/json
 ```
 
-# Response: Success
+***
+
+# Response
+##Success
 ```json
 [
     {
