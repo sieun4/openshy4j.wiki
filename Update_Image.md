@@ -2,7 +2,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|post| `/v2/images//updateImageRequest` |이미지 수정 요청|
+|post| `/v2/images/updateImageRequest` |이미지 수정 요청|
 
 
 # **Parameters** 
