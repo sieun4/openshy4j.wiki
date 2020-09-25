@@ -46,6 +46,9 @@ Openshy4j API Server
 * [detach_Subnet](https://github.com/sieun4/openshy4j/wiki/Detach-Subnet-to-Router-%F0%9F%97%BA)
 
 ## Floating IP 🌫
+* [List_FloatingIPs](https://github.com/sieun4/openshy4j/wiki/List-Floating-IP)
+* [Create_FloatingIP](https://github.com/sieun4/openshy4j/wiki/Create-Floating-IP)
+* [Delete_FloatingIP](https://github.com/sieun4/openshy4j/wiki/Delete-Floating-IP)
 
 ## Server 💻
 * [Get_Server](https://github.com/sieun4/openshy4j/wiki/Get-Server-%F0%9F%92%BB)
