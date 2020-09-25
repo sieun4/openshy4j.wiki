@@ -12,6 +12,9 @@ Openshy4j API Server
 
 ## Flavor
 * [List_Flavors](https://github.com/sieun4/openshy4j/wiki/List-Flavors)
+* [Create_Flavor](https://github.com/sieun4/openshy4j/wiki/Create-Flavor)
+* [Get_Flavor](https://github.com/sieun4/openshy4j/wiki/Get-Flavor)
+* [Delete_Flavor](https://github.com/sieun4/openshy4j/wiki/Delete-Flavor)
 
 ## Image 💿
 * [List_Images](https://github.com/sieun4/openshy4j/wiki/List_Images)
