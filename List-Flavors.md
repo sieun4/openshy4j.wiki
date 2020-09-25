@@ -5,7 +5,9 @@
 
 
 # Header
-```Content-Type: application/json```
+```
+Content-Type: application/json
+```
 
 # Response: Success
 ```json
