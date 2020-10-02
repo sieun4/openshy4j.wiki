@@ -15,7 +15,7 @@
 
 # **Header**
 ```
-Content-Type: multipart/form-data
+Content-Type: application/json
 ```
 
 # **Response: Success**
