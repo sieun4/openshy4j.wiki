@@ -2,7 +2,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|post| `/v2/images/updateImageRequest` |이미지 수정 요청|
+|PUT| `/v2/images` |이미지 수정 요청|
 
 
 # **Parameters** 
@@ -21,6 +21,6 @@ Content-Type: multipart/form-data
 # **Response: Success**
 ```
 {
-    // 화면으로 구성하였습니다.
+    "이미지가 수정되었습니다."
 }
 ```
