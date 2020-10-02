@@ -19,6 +19,6 @@ Content-Type: application/json
 # **Response: Success**
 ```
 {
-    // 화면으로 구성하였습니다.
+    // 이미지 목록
 }
 ```
