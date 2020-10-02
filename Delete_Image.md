@@ -2,7 +2,7 @@
 # **URL**
 |METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-|post| `/v2/images/deleteImageRequest` |이미지 삭제 요청|
+|DELELTE| `/v2/images` |이미지 삭제 요청|
 
 
 # **Parameters** 
@@ -19,6 +19,6 @@ Content-Type: multipart/form-data
 # **Response: Success**
 ```
 {
-    // 화면으로 구성하였습니다.
+    "이미지가 삭제되었습니다."
 }
 ```
